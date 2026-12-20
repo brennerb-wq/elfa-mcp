@@ -13,6 +13,7 @@ Agent/hosting design: [docs/agent-protocol.md](docs/agent-protocol.md)
 ## Tools
 | Tool | Purpose |
 |---|---|
+| `design_options` | Designer-consultant mode: dimensions (+ optional needs/budget/style) in, three validated priced options with render prompts and a recommendation out. Minimal prompting |
 | `search_products` / `get_product` | Look up components by name or SKU (real Container Store SKUs, list prices) |
 | `list_finishes` | Finishes with material, texture description, care notes |
 | `validate_elfa_layout` | Check a layout against sourced sizing rules |

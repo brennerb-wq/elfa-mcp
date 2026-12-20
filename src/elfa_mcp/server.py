@@ -11,6 +11,7 @@ from .baseline_data import CLASSIC_SRC, DECOR_SRC
 from .design import (bill_of_materials, compare_systems, default_shelf_finish, default_shelf_type,
                      total_price, validate_layout)
 from .models import Category, Finish, Issue, LayoutRequest, Product, System
+from .consultant import design_options as _design_options
 from .checkout import build_checkout, manifest_csv, manifest_json
 from .install import SOURCES as INSTALL_SOURCES, installation_guide
 from .render import (hyper_realistic_image_prompt, render_elevation_svg,
@@ -150,3 +151,21 @@ def prepare_checkout(layout: LayoutRequest, fulfillment: str = "ship",
     elif export_format is not None:
         raise ValueError("export_format must be None, 'csv' or 'json'")
     return out
+
+
+@mcp.tool()
+def design_options(wall_width_in: float, wall_height_in: float = 96,
+                   needs: list[str] | None = None, budget_usd: float | None = None,
+                   style: str | None = None) -> dict:
+    """Designer-consultant mode: minimal prompting in, options out.
+
+    Give dimensions (and optionally needs like hanging/folded/drawers/shoes/
+    long_hang/kids/shared, a budget, or a style) and get three complete,
+    validated options (Value Classic wire, Balanced Décor+ wire, Premium
+    Décor+ natural birch) with prices, render prompts, a recommendation,
+    and the few questions that would refine it. Use this when the user says
+    "I have a closet this big, show me my options" instead of making them
+    specify sections and parts.
+    """
+    return _design_options(catalog, wall_width_in, wall_height_in, needs,
+                           budget_usd, style)

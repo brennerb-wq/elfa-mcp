@@ -85,3 +85,12 @@ def test_prepare_checkout_manifest():
         raise AssertionError("bad fulfillment accepted")
     except ValueError:
         pass
+
+
+def test_design_options_consultant():
+    from elfa_mcp.consultant import design_options
+    out = design_options(CAT, 66, 96, needs=["hanging", "drawers"], budget_usd=600)
+    assert len(out["options"]) == 3
+    assert out["options"][0]["within_budget"] is True
+    assert out["recommendation"]["name"].startswith("Value")
+    assert all(o["render_prompt"]["prompt"] for o in out["options"])
