@@ -1,0 +1,402 @@
+{
+  "generated": "2026-12-20",
+  "source": "containerstore.com pre-designed Elfa spaces via search snippets (crawl dates per tier; prices observed-with-date, NOT live)",
+  "system_depth_in": 16,
+  "heights_in": {
+    "Classic": 84,
+    "Decor+": 85.5,
+    "Decor+ tall": 105
+  },
+  "copyright_note": "Images in evals/images/ are The Container Store marketing images downloaded for private eval reference. Do NOT commit to a public repo without rights review; link-only (image_url/page_url) is the recommended public form.",
+  "tiers": [
+    {
+      "width_ft": 2,
+      "width_in": 24,
+      "system": "Classic",
+      "name": "Elfa Classic 2' Reach-In Closet",
+      "sku": "10086769",
+      "product_id": "11023949",
+      "price_regular_usd_observed": 599.99,
+      "price_sale_usd_observed": 579.99,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Single 24in section; short-hang rod over mesh drawers; door & wall rack upsell for small spaces (inferred from catalog caption)",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-2-reach-in-closet/123d?productId=11023949&skuId=10086769",
+      "crawl_age": "~14-95d before 2026-12-20"
+    },
+    {
+      "width_ft": 3,
+      "width_in": 36,
+      "system": "Classic",
+      "name": "Elfa Classic 3' Closet Starter Kit",
+      "sku": "10079670",
+      "product_id": "11018278",
+      "price_regular_usd_observed": 429.99,
+      "price_sale_usd_observed": 257.99,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Starter kit: long+short hanging configurable, ventilated shelves for shoes/folded; no drawers in base kit (sourced description)",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-3-closet-kit/123d?productId=11018278&skuId=10079670",
+      "crawl_age": "~95d before 2026-12-20"
+    },
+    {
+      "width_ft": 3,
+      "width_in": 36,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 3' Closet with Mesh Drawers",
+      "sku": "10101773",
+      "product_id": "11025035",
+      "price_regular_usd_observed": null,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Single section, mesh drawers, natural birch; price not in snippet",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-3-closet-with-mesh-drawers/123d?productId=11025035&skuId=10101773",
+      "crawl_age": "~90d before 2026-12-20"
+    },
+    {
+      "width_ft": 4,
+      "width_in": 48,
+      "system": "Classic",
+      "name": "Elfa Classic 4' Reach-In Closet",
+      "sku": "10081557",
+      "product_id": "11023947",
+      "price_regular_usd_observed": 799.99,
+      "price_sale_usd_observed": 559.99,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Short-hang + ventilated shelves + mesh drawers (sourced); image shows top shelves, full-width rod, 6 drawers (2-wide), 2 shoe shelves below hanging",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-4-reach-in-closet/123d?productId=11023947",
+      "crawl_age": "~30d before 2026-12-20"
+    },
+    {
+      "width_ft": 4,
+      "width_in": 48,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 4' Reach-In Short-Hang Closet",
+      "sku": "10102653",
+      "product_id": "11025186",
+      "price_regular_usd_observed": 1400,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Short-hang, ventilated shelves with wood trim above hanging, seasonal top shelf (sourced)",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-4-reach-in-short-hang-closet/123d?productId=11025186&skuId=10102653",
+      "crawl_age": "~94d before 2026-12-20"
+    },
+    {
+      "width_ft": 4,
+      "width_in": 48,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 4' Closet with Angled Shoe Shelves",
+      "sku": "10102092",
+      "product_id": "11025078",
+      "price_regular_usd_observed": 2200,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Shoe-forward variant: angled shoe shelves, birch (sourced name/finish)",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-4-closet-with-angled-shoe-shelves/123d?productId=11025078&skuId=10102092",
+      "crawl_age": "~95d before 2026-12-20"
+    },
+    {
+      "width_ft": 5,
+      "width_in": 60,
+      "system": "Classic",
+      "name": "Elfa Classic 5' Reach-In Closet",
+      "sku": "10081558",
+      "product_id": "11010462",
+      "price_regular_usd_observed": 899.99,
+      "price_sale_usd_observed": 539.99,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Mid reach-in; pattern inferred: hanging section + drawer/shelf tower, top shelf",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-5-white-reach-in-closet/123d?productId=11010462&skuId=10081558",
+      "crawl_age": "~30-95d before 2026-12-20"
+    },
+    {
+      "width_ft": 5,
+      "width_in": 60,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 5' Closet with Solid Drawers",
+      "sku": "10101800",
+      "product_id": "11025073",
+      "price_regular_usd_observed": null,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Solid drawers variant; price not in snippet",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-5-closet-with-solid-drawers/123d?productId=11025073&skuId=10096314",
+      "crawl_age": "~90d before 2026-12-20"
+    },
+    {
+      "width_ft": 6,
+      "width_in": 72,
+      "system": "Classic",
+      "name": "Elfa Classic 6' Reach-In Closet",
+      "sku": "10079592",
+      "product_id": "11023944",
+      "price_regular_usd_observed": 949.99,
+      "price_sale_usd_observed": 664.99,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Canonical 6ft: top ventilated shelves (seasonal), middle rods for sweaters/shirts/jackets, rod beside mesh drawers for pants, mesh gliding shoe shelf + shoe rack (sourced description)",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-6-reach-in-closet/123d?productId=11023944&skuId=10079592",
+      "crawl_age": "~90d before 2026-12-20"
+    },
+    {
+      "width_ft": 6,
+      "width_in": 72,
+      "system": "Classic",
+      "name": "Elfa Classic 6' Reach-In Closet Solutions (drawer-heavy)",
+      "sku": "10086771",
+      "product_id": "11016114",
+      "price_regular_usd_observed": 1500,
+      "price_sale_usd_observed": 1125,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Short-hanging, shelves for shoes, mesh drawers; higher price = more drawers/accessories (inferred)",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/elfa-classic-6'-white-reach_in-closet-solutions/12d?productId=11016114",
+      "crawl_age": "~40d before 2026-12-20"
+    },
+    {
+      "width_ft": 6,
+      "width_in": 72,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 6' Reach-In Closet with Solid Drawers",
+      "sku": "10102111",
+      "product_id": "11025082",
+      "price_regular_usd_observed": 3500,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Upper seasonal shelves, solid full-extension drawers, LED lighting in D\u00e9cor+ line (sourced)",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-6-reach-in-closet-with-solid-drawers/123d?productId=11025082",
+      "crawl_age": "~56d before 2026-12-20"
+    },
+    {
+      "width_ft": 7,
+      "width_in": 84,
+      "system": "Classic",
+      "name": "Elfa Classic 7' Reach-In Closet",
+      "sku": "10081560",
+      "product_id": "11012842",
+      "price_regular_usd_observed": 999.99,
+      "price_sale_usd_observed": null,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Wider reach-in; inferred: two hanging zones + central drawer/shelf tower",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-7-graphite-reach-in-closet/123d?productId=11012842",
+      "crawl_age": "~2-37d before 2026-12-20"
+    },
+    {
+      "width_ft": 7,
+      "width_in": 84,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 7' Closet with Mesh Drawers",
+      "sku": "10101814",
+      "product_id": "11025083",
+      "price_regular_usd_observed": null,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Mesh drawers, natural birch",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-7-closet-with-mesh-drawers/123d?productId=11025083&skuId=10101814",
+      "crawl_age": "~96d before 2026-12-20"
+    },
+    {
+      "width_ft": 8,
+      "width_in": 96,
+      "system": "Classic",
+      "name": "Elfa Classic 8' Reach-In Closet",
+      "sku": "10081561",
+      "product_id": "11012843",
+      "price_regular_usd_observed": 1500,
+      "price_sale_usd_observed": 1050,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Same canonical recipe scaled: top shelves, middle rods, pants rod by drawers, shoe shelf+rack (sourced, shared 6/8ft description)",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-8--graphite-reach-in-closet/123d?productId=11012843",
+      "crawl_age": "~2d before 2026-12-20"
+    },
+    {
+      "width_ft": 8,
+      "width_in": 96,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 8' Closet with Horizontal Solid Drawers",
+      "sku": "10102753",
+      "product_id": "11025192",
+      "price_regular_usd_observed": 3700,
+      "price_sale_usd_observed": null,
+      "height_in": 85.5,
+      "depth_in": 16,
+      "canonical_pattern": "Horizontal (wide) solid drawers, shoe shelves, hanging shirts/jackets (sourced snippet)",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-8-closet-with-horizontal-solid-drawers/123d?productId=11025192&skuId=10102753",
+      "crawl_age": "~95d before 2026-12-20"
+    },
+    {
+      "width_ft": 10,
+      "width_in": 120,
+      "system": "Classic",
+      "name": "Elfa Classic 10' Reach-In Closet",
+      "sku": "10106325",
+      "product_id": "11027261",
+      "price_regular_usd_observed": 799.99,
+      "price_sale_usd_observed": null,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Note: low price suggests starter/kit configuration, not full drawer build \u2014 price alone does not imply complexity (inferred)",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-10-reach-in-closet/123d?productId=11027261&skuId=10106325",
+      "crawl_age": "~90d before 2026-12-20"
+    },
+    {
+      "width_ft": 10,
+      "width_in": 120,
+      "system": "Decor+",
+      "name": "Decor+ by Elfa 10' Tall Closet",
+      "sku": "10102794",
+      "product_id": "11025241",
+      "price_regular_usd_observed": 5189,
+      "price_sale_usd_observed": 3891.75,
+      "height_in": 105,
+      "depth_in": 16,
+      "canonical_pattern": "Tall: mix ventilated+D\u00e9cor+ shelves, long- and short-hang, LED, full-extension drawers (sourced); 120in wide x 105in high",
+      "source_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-10-tall-closet/123d?productId=11025241",
+      "crawl_age": "~180d before 2026-12-20"
+    },
+    {
+      "width_ft": 6,
+      "width_in": 72,
+      "system": "Classic walk-in",
+      "name": "Elfa Classic 6' Platinum Walk-In Closet",
+      "sku": "10067483",
+      "product_id": "11002203",
+      "price_regular_usd_observed": 2800,
+      "price_sale_usd_observed": 1960,
+      "height_in": 84,
+      "depth_in": 16,
+      "canonical_pattern": "Walk-in footprint 96x72in exterior dims in snippet (two walls inferred); drawer storage + hanging + angled shoe shelves in Platinum line",
+      "source_url": "https://www.containerstore.com/s/elfa/predesigned-spaces/closet/elfa-classic-6-platinum-walk-in-closet/123d?productId=11002203",
+      "crawl_age": "~2-27d before 2026-12-20"
+    }
+  ],
+  "images": [
+    {
+      "file": "images/classic-4ft.jpg",
+      "label": "Elfa Classic 4' Reach-In Closet Solution",
+      "image_url": "https://www.containerstore.com/catalogimages/580903/4ft_white_11007695.jpg?width=600&height=600&align=center",
+      "page_url": "https://joincheckmate.com/products/containerstore.com/elfa-classic-4-reach-in-closet-solution/01g4s4g4hxr6tpkc9mc5sbrkw1/525290a94250faeb92d3e6dea0ccb957",
+      "bytes": 50069,
+      "verified_image_magic": true
+    },
+    {
+      "file": "images/decor-6ft.jpg",
+      "label": "Decor+ by Elfa 6' Closet with Solid Drawers",
+      "image_url": "https://images.containerstore.com/catalogimages/580569/6ftx16in_10101807_decorplus_mesh_dra.jpg",
+      "page_url": "https://www.containerstore.com/s/elfa/decor-plus-by-elfa/decor-plus-by-elfa-predesigned-spaces/decor-plus-by-elfa-6-closet-with-solid-drawers/123d?productId=11025075",
+      "bytes": 188749,
+      "verified_image_magic": true
+    },
+    {
+      "file": "images/decor-8ft.jpg",
+      "label": "Decor+ by Elfa 8' Closet with Horizontal Solid Drawers",
+      "image_url": "https://www.containerstore.com/catalogimages/557519/8ftx16in_10102752_decorplus_solid_dr.jpg",
+      "page_url": "https://vinocarium.com/?shop/items/H37499135267/",
+      "bytes": 215793,
+      "verified_image_magic": true
+    },
+    {
+      "file": "images/decor-8ft-mesh.jpg",
+      "label": "Decor+ 8ft mesh-drawer closet (file named 10101825 decorplus)",
+      "image_url": "https://www.containerstore.com/catalogimages/580385/8ftx16in_10101825_decorplus_mesh_dra.jpg",
+      "page_url": "https://www.bluemantoolz.com/?shop/items/O6280488328/",
+      "bytes": 229266,
+      "verified_image_magic": true
+    },
+    {
+      "file": "images/classic-10ft-graphite.jpg",
+      "label": "Elfa Classic graphite 10ft full-wall closet",
+      "image_url": "https://images.containerstore.com/catalogimages/387341/EL_19_elfa-Graphite-10ft_V2_RGB%2071.jpg",
+      "page_url": "https://bayuninarahitadecoration.web.app/gallery/elfa-sliding-doors-cost.html",
+      "bytes": 326857,
+      "verified_image_magic": true
+    },
+    {
+      "file": "images/decor-shoe-shelves-detail.jpg",
+      "label": "Decor birch shoe shelves detail",
+      "image_url": "http://containerstore.com/catalogimages/321373/EL_17_100-elfa-Decor-Birch_Details_R.jpg",
+      "page_url": "https://e-darasolutions.com/item-ed12-3692170.html",
+      "bytes": 248690,
+      "verified_image_magic": true
+    }
+  ],
+  "image_search_failures": "Queries for 2/3/5/6/7/10ft Classic returned duplicate generic catalog images (same file reused across tiers); duplicates and mismatched files were discarded rather than mislabeled. Only 6 distinct verified images kept.",
+  "canonical_patterns": [
+    "Every tier: top shelf zone for seasonal/out-of-season storage above hanging.",
+    "Hanging is predominantly short-hang (shirts/jackets/sweaters); long-hang appears in starter kits and 10ft tall D\u00e9cor+.",
+    "Drawer tower beside hanging; mesh drawers in Classic, solid full-extension in D\u00e9cor+ premium, mesh also offered in D\u00e9cor+.",
+    "Dedicated shoe storage (gliding shoe shelf, shoe rack, angled shoe shelves) in 4ft+ canonical builds \u2014 not just flat shelves.",
+    "Pants rod next to drawers in 6/8ft Classic canonical description.",
+    "Accessories layer: door & wall rack (small closets), LED lighting (D\u00e9cor+), back panels/lighting in inspiration imagery (not in base SKUs above).",
+    "Price complexity signal: same width spans ~2x (6ft Classic $950 vs $1,500 reg) driven by drawer/accessory count; starter kits are far cheaper and drawer-free."
+  ],
+  "rubric": [
+    {
+      "criterion": "Dimensions fit",
+      "pass": "Sections sum <= wall width, standards inside track ends, height/depth respected (16in system)",
+      "fail": "Sections overflow wall or ignore depth/door swing"
+    },
+    {
+      "criterion": "Standard section widths",
+      "pass": "24/30/36in sections (Elfa standard widths)",
+      "fail": "Arbitrary widths with no matching shelf/rod SKUs"
+    },
+    {
+      "criterion": "Hanging clearance",
+      "pass": "Short-hang ~36-45in clear, double-hang ~42/84in, long-hang 66-72in where claimed",
+      "fail": "Rod height leaves hems dragging on drawers/shelves"
+    },
+    {
+      "criterion": "Drawer/shelf balance",
+      "pass": "Drawer tower + folded shelves + top seasonal shelf, roughly canonical for tier",
+      "fail": "All shelves no drawers at 6ft+, or drawers blocking hanging"
+    },
+    {
+      "criterion": "Shoe storage",
+      "pass": "Dedicated shoe shelf/rack/angled shelves at 4ft+ or explicit floor-shoe note",
+      "fail": "No shoe plan at 6ft+"
+    },
+    {
+      "criterion": "Top-shelf use",
+      "pass": "Top shelf above rod for seasonal storage",
+      "fail": "Dead space above rod in 84in+ closet"
+    },
+    {
+      "criterion": "Price band vs canonical",
+      "pass": "Within canonical reg-price band for width/system/complexity, sale vs reg labelled",
+      "fail": "D\u00e9cor+ priced like Classic, or stale prices presented as live"
+    },
+    {
+      "criterion": "SKU exactness / no invented parts",
+      "pass": "Every line a real SKU, finish/size match, renumbered SKUs handled",
+      "fail": "Invented SKUs, wrong finish, substituted parts"
+    }
+  ],
+  "cross_check_design_options_66x96": {
+    "ours": "36in rod+1 shelf | 24in 3 shelves+4 drawers; Classic $504 / D\u00e9cor+ wire $1,138 / D\u00e9cor+ birch $1,393 (baseline list, 2026-12-20)",
+    "canonical_6ft": "Classic reg $950-$1,500; D\u00e9cor+ solid $3,500 reg (observed, dated)",
+    "gaps": [
+      "Price: our Classic $504 is below canonical 6ft band \u2014 fewer parts (no shoe shelf/rack, no pants rod, single top shelf, 4 drawers) and baseline list vs pre-designed bundle pricing. Flag, don't hide.",
+      "No dedicated shoe storage \u2014 canonical 4ft+ builds include gliding shoe shelf/rack or angled shoe shelves.",
+      "No pants rod / second hanging zone; canonical 6ft separates pants beside drawers.",
+      "Top shelf only over hanging section; canonical runs seasonal shelving across more width.",
+      "No accessories layer offered (door rack, LED lighting for D\u00e9cor+, dividers) \u2014 canonical upsell/completeness gap.",
+      "D\u00e9cor+ birch $1,393 vs canonical D\u00e9cor+ 6ft $3,500: stale 2024 D\u00e9cor+ baseline + fewer components; must label stale."
+    ],
+    "strengths": [
+      "Standard 36+24 sections, spacing-validated",
+      "Exact SKUs + checkout manifest (canonical pages don't expose parts list)",
+      "Install guide with spacing checks"
+    ]
+  }
+}

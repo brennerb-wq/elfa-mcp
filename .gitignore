@@ -2,3 +2,6 @@ __pycache__/
 *.egg-info/
 .venv/
 .pytest_cache/
+
+# Container Store marketing images: local eval reference only, link-only in repo
+evals/images/
